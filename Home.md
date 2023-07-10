@@ -1,12 +1,4 @@
----
-author: Rich Jones
-generator: pandoc
-title: Joint Model
-viewport: width=device-width, initial-scale=1.0, user-scalable=yes
----
-
-Rich Jones
-
+Rich Jones<br>
 July 10 2023
 
 # Overview
